@@ -100,7 +100,7 @@ GitHub Actions run is their first test.
 * No real cfDNA methylation with known tumor fraction was used; accuracy and LOD numbers are for simulated data and depend on
   the simulator's assumptions (documented in `docs/model_card.md`).
 * The healthy reference is estimated from 40 simulated samples; errors in a real reference would add bias the CIs ignore.
-* The Python DML is a compact re-implementation, not a replacement for DSS; it has no spatial smoothing.
+* The Python DML is a compact re-implementation with AI assistance, not a replacement for DSS; it has no spatial smoothing.
 * The fragment-size term is a minor contributor in these simulations and its weight (0.02) is a hand-set tempering factor.
 * Sample sizes in the sensitivity curves are small (30-40 replicates per point).
 
