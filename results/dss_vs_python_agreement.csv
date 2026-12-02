@@ -1,0 +1,8 @@
+,value
+spearman_neglog10p_python_vs_DSS,0.9591263906903232
+auc_python,0.9174354279891305
+auc_DSS,0.914030808423913
+python_fdp_at_fdr05,0.02158273381294964
+DSS_fdp_at_fdr05,0.057971014492753624
+python_tpr_at_fdr05,0.255
+DSS_tpr_at_fdr05,0.40625

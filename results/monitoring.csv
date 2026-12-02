@@ -1,0 +1,5 @@
+,value
+example_first_alarm,54.0
+false_alarm_prob_in_40_control_runs,0.252
+median_runs_to_detect_drift,18.0
+detected_after_onset_fraction,0.748

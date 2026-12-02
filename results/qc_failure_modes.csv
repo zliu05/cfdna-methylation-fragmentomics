@@ -1,0 +1,6 @@
+condition,reject_rate
+pass (held-out),0.024
+low_depth,1.0
+incomplete_conversion,1.0
+degraded,1.0
+gdna_contamination,1.0

@@ -1,0 +1,7 @@
+data/public/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.Rproj.user/
+.Rhistory
